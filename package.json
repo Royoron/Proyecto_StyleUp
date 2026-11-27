@@ -7,7 +7,12 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:e2e": "playwright test --project=aceptacion-chromium --project=usabilidad-chromium --project=portabilidad-chromium --project=portabilidad-firefox --project=portabilidad-iphone13 --project=portabilidad-pixel7 --project=portabilidad-ipad",
+    "test:aceptacion": "playwright test --project=aceptacion-chromium",
+    "test:usabilidad": "playwright test --project=usabilidad-chromium",
+    "test:portabilidad": "playwright test --project=portabilidad-chromium --project=portabilidad-firefox --project=portabilidad-iphone13 --project=portabilidad-pixel7 --project=portabilidad-ipad",
+    "test:mantenibilidad": "node pruebas/mantenibilidad/analizar_mantenibilidad.mjs && npx jscpd src apiStyleup/src --ignore '**/generated/**,**/*.d.ts' -o pruebas/reportes/mantenibilidad/jscpd"
   },
   "dependencies": {
     "bootstrap": "^5.3.8",
@@ -17,8 +22,10 @@
     "react-router-dom": "^7.14.2"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
     "@babel/core": "^7.29.0",
     "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.64.1",
     "@rolldown/plugin-babel": "^0.2.3",
     "@types/babel__core": "^7.20.5",
     "@types/node": "^24.12.2",
@@ -26,10 +33,12 @@
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.1",
     "babel-plugin-react-compiler": "^1.0.0",
+    "docx": "^9.15.0",
     "eslint": "^10.2.1",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.5.0",
+    "jscpd": "^5.4.2",
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.58.2",
     "vite": "^8.0.10"

@@ -32,3 +32,7 @@ apiStyleup/src/generated/prisma/
 *.njsproj
 *.sln
 *.sw?
+
+# Pruebas
+apiStyleup/tests/test.db*
+apiStyleup/perf.db*

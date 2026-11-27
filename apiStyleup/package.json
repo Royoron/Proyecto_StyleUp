@@ -10,7 +10,14 @@
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
     "prisma:studio": "prisma studio",
-    "prisma:seed": "prisma db seed"
+    "prisma:seed": "prisma db seed",
+    "test": "vitest run",
+    "test:integracion": "vitest run tests/integracion",
+    "test:incremental": "vitest run tests/integracion/incremental",
+    "test:hilos": "vitest run tests/integracion/hilos",
+    "test:seguridad": "vitest run tests/seguridad",
+    "test:fiabilidad": "vitest run tests/fiabilidad",
+    "test:coverage": "vitest run --coverage"
   },
   "keywords": [],
   "author": "",
@@ -38,8 +45,13 @@
     "@types/express": "^5.0.6",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^25.6.2",
+    "@types/supertest": "^7.2.1",
+    "@vitest/coverage-v8": "^3.2.7",
+    "@vitest/ui": "^3.2.7",
     "nodemon": "^3.1.14",
+    "supertest": "^7.3.1",
     "tsx": "^4.21.0",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "vitest": "^3.2.7"
   }
 }

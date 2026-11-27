@@ -1,0 +1,1387 @@
+{
+  "duplicates": [
+    {
+      "firstFile": {
+        "end": 89,
+        "endLoc": {
+          "column": 16,
+          "line": 89,
+          "position": 2531
+        },
+        "name": "modules/barberos/barbero.service.ts",
+        "start": 81,
+        "startLoc": {
+          "column": 4,
+          "line": 81,
+          "position": 2272
+        }
+      },
+      "format": "typescript",
+      "fragment": "    });\n    if (existing)\n      throw new ApiError(StatusCodes.CONFLICT, \"El correo ya está registrado\");\n  }\n\n  const data: Record<string, unknown> = { ...patch };\n  if (patch.contrasena) data.contrasena = await hashPassword(patch.contrasena);\n\n  return prisma.barbero.update({",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 9,
+      "secondFile": {
+        "end": 76,
+        "endLoc": {
+          "column": 16,
+          "line": 76,
+          "position": 2215
+        },
+        "name": "modules/clientes/cliente.service.ts",
+        "start": 69,
+        "startLoc": {
+          "column": 87,
+          "line": 69,
+          "position": 1962
+        }
+      },
+      "tokens": 55
+    },
+    {
+      "firstFile": {
+        "end": 53,
+        "endLoc": {
+          "column": 8,
+          "line": 53,
+          "position": 1269
+        },
+        "name": "api/tokenStore.ts",
+        "start": 41,
+        "startLoc": {
+          "column": 19,
+          "line": 41,
+          "position": 918
+        }
+      },
+      "format": "typescript",
+      "fragment": "  if (!accessToken && canUseStorage()) {\n    const raw = window.localStorage.getItem(TOKENS_KEY);\n    if (raw) {\n      try {\n        const parsed = JSON.parse(raw) as ApiTokens;\n        accessToken = parsed.accessToken;\n        refreshToken = parsed.refreshToken;\n      } catch {\n        window.localStorage.removeItem(TOKENS_KEY);\n      }\n    }\n  }\n  return accessToken;",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 13,
+      "secondFile": {
+        "end": 69,
+        "endLoc": {
+          "column": 8,
+          "line": 69,
+          "position": 1697
+        },
+        "name": "api/tokenStore.ts",
+        "start": 57,
+        "startLoc": {
+          "column": 20,
+          "line": 57,
+          "position": 1346
+        }
+      },
+      "tokens": 65
+    },
+    {
+      "firstFile": {
+        "end": 28,
+        "endLoc": {
+          "column": 7,
+          "line": 28,
+          "position": 1073
+        },
+        "name": "components/modals/LoginModal.tsx",
+        "start": 22,
+        "startLoc": {
+          "column": 35,
+          "line": 22,
+          "position": 878
+        }
+      },
+      "format": "tsx",
+      "fragment": "  const rol: RolUsuario = \"cliente\";\n  const [cedula, setCedula] = useState(\"\");\n  const [password, setPassword] = useState(\"\");\n  const [error, setError] = useState(\"\");\n  const [cargando, setCargando] = useState(false);\n\n  const handleSubmit = async () => {",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 7,
+      "secondFile": {
+        "end": 13,
+        "endLoc": {
+          "column": 7,
+          "line": 13,
+          "position": 526
+        },
+        "name": "pages/Login.tsx",
+        "start": 8,
+        "startLoc": {
+          "column": 66,
+          "line": 8,
+          "position": 327
+        }
+      },
+      "tokens": 50
+    },
+    {
+      "firstFile": {
+        "end": 38,
+        "endLoc": {
+          "column": 28,
+          "line": 38,
+          "position": 1375
+        },
+        "name": "components/modals/LoginModal.tsx",
+        "start": 29,
+        "startLoc": {
+          "column": 4,
+          "line": 29,
+          "position": 1107
+        }
+      },
+      "format": "tsx",
+      "fragment": "    if (!cedula || !password) {\n      setError(\"Completa todos los campos.\");\n      return;\n    }\n    setCargando(true);\n    const resultado = await login(cedula, password, rol);\n    setCargando(false);\n    if (!resultado.ok) {\n      setError(\n        resultado.mensaje ??",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 10,
+      "secondFile": {
+        "end": 43,
+        "endLoc": {
+          "column": 35,
+          "line": 43,
+          "position": 1409
+        },
+        "name": "pages/Login.tsx",
+        "start": 35,
+        "startLoc": {
+          "column": 4,
+          "line": 35,
+          "position": 1142
+        }
+      },
+      "tokens": 54
+    },
+    {
+      "firstFile": {
+        "end": 61,
+        "endLoc": {
+          "column": 42,
+          "line": 61,
+          "position": 2041
+        },
+        "name": "components/modals/LoginModal.tsx",
+        "start": 50,
+        "startLoc": {
+          "column": 26,
+          "line": 50,
+          "position": 1683
+        }
+      },
+      "format": "tsx",
+      "fragment": "        {/* Encabezado */}\n        <div className=\"su-modal-header\">\n          <div className=\"su-modal-logo\">\n            Style<span>Up</span>\n          </div>\n          <button className=\"su-modal-close\" onClick={onClose}>\n            <i className=\"bi bi-x-lg\" />\n          </button>\n        </div>\n\n        <div className=\"su-modal-body\">\n          <h4 className=\"su-modal-titulo\">Iniciar sesión</h4>",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 12,
+      "secondFile": {
+        "end": 133,
+        "endLoc": {
+          "column": 42,
+          "line": 133,
+          "position": 3057
+        },
+        "name": "components/modals/RegistroBarberoModal.tsx",
+        "start": 122,
+        "startLoc": {
+          "column": 7,
+          "line": 122,
+          "position": 2699
+        }
+      },
+      "tokens": 72
+    },
+    {
+      "firstFile": {
+        "end": 43,
+        "endLoc": {
+          "column": 41,
+          "line": 43,
+          "position": 1053
+        },
+        "name": "components/modals/RegistroBarberoModal.tsx",
+        "start": 36,
+        "startLoc": {
+          "column": 21,
+          "line": 36,
+          "position": 835
+        }
+      },
+      "format": "tsx",
+      "fragment": "    hora_fin: \"17:00\",\n  });\n  const [confirmar, setConfirmar] = useState(\"\");\n  const [error, setError] = useState(\"\");\n  const [cargando, setCargando] = useState(false);\n\n  const handleChange = (\n    e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>,",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 8,
+      "secondFile": {
+        "end": 35,
+        "endLoc": {
+          "column": 61,
+          "line": 35,
+          "position": 1223
+        },
+        "name": "components/modals/RegistroClienteModal.tsx",
+        "start": 27,
+        "startLoc": {
+          "column": 16,
+          "line": 27,
+          "position": 972
+        }
+      },
+      "tokens": 51
+    },
+    {
+      "firstFile": {
+        "end": 50,
+        "endLoc": {
+          "column": 5,
+          "line": 50,
+          "position": 1306
+        },
+        "name": "components/modals/RegistroBarberoModal.tsx",
+        "start": 40,
+        "startLoc": {
+          "column": 48,
+          "line": 40,
+          "position": 983
+        }
+      },
+      "format": "tsx",
+      "fragment": "  const [cargando, setCargando] = useState(false);\n\n  const handleChange = (\n    e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>,\n  ) => {\n    const { name, value } = e.target;\n    if (name === \"id_especialidad\") {\n      setForm((prev) => ({ ...prev, id_especialidad: Number(value) }));\n    } else {\n      setForm((prev) => ({ ...prev, [name]: value }));\n    }",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 11,
+      "secondFile": {
+        "end": 480,
+        "endLoc": {
+          "column": 5,
+          "line": 480,
+          "position": 13985
+        },
+        "name": "pages/DashboardBarbero.tsx",
+        "start": 470,
+        "startLoc": {
+          "column": 4,
+          "line": 470,
+          "position": 13662
+        }
+      },
+      "tokens": 83
+    },
+    {
+      "firstFile": {
+        "end": 133,
+        "endLoc": {
+          "column": 42,
+          "line": 133,
+          "position": 3057
+        },
+        "name": "components/modals/RegistroBarberoModal.tsx",
+        "start": 104,
+        "startLoc": {
+          "column": 34,
+          "line": 104,
+          "position": 2383
+        }
+      },
+      "format": "tsx",
+      "fragment": "      horario: crearHorarioGeneral(),\n    });\n    setCargando(false);\n\n    if (!ok) {\n      setError(mensaje);\n      return;\n    }\n\n    onRegistroExitoso();\n    onClose();\n  };\n\n  return (\n    <div className=\"su-modal-overlay\" onClick={onClose}>\n      <div\n        className=\"su-modal su-modal-lg\"\n        onClick={(e) => e.stopPropagation()}\n      >\n        <div className=\"su-modal-header\">\n          <div className=\"su-modal-logo\">\n            Style<span>Up</span>\n          </div>\n          <button className=\"su-modal-close\" onClick={onClose}>\n            <i className=\"bi bi-x-lg\" />\n          </button>\n        </div>\n\n        <div className=\"su-modal-body\">\n          <h4 className=\"su-modal-titulo\">Registro de barbero</h4>",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 30,
+      "secondFile": {
+        "end": 101,
+        "endLoc": {
+          "column": 42,
+          "line": 101,
+          "position": 2818
+        },
+        "name": "components/modals/RegistroClienteModal.tsx",
+        "start": 71,
+        "startLoc": {
+          "column": 30,
+          "line": 71,
+          "position": 2143
+        }
+      },
+      "tokens": 140
+    },
+    {
+      "firstFile": {
+        "end": 158,
+        "endLoc": {
+          "column": 39,
+          "line": 158,
+          "position": 3931
+        },
+        "name": "components/modals/RegistroBarberoModal.tsx",
+        "start": 148,
+        "startLoc": {
+          "column": 12,
+          "line": 148,
+          "position": 3595
+        }
+      },
+      "format": "tsx",
+      "fragment": "            </button>\n          </div>\n\n          <div className=\"row g-3\">\n            <div className=\"col-6\">\n              <label className=\"etiqueta-campo\">Nombre *</label>\n              <input\n                className=\"campo-formulario\"\n                name=\"nombre\"\n                value={form.nombre}\n                onChange={handleChange}",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 11,
+      "secondFile": {
+        "end": 117,
+        "endLoc": {
+          "column": 39,
+          "line": 117,
+          "position": 3428
+        },
+        "name": "components/modals/RegistroClienteModal.tsx",
+        "start": 107,
+        "startLoc": {
+          "column": 12,
+          "line": 107,
+          "position": 3092
+        }
+      },
+      "tokens": 56
+    },
+    {
+      "firstFile": {
+        "end": 249,
+        "endLoc": {
+          "column": 39,
+          "line": 249,
+          "position": 7152
+        },
+        "name": "components/modals/RegistroBarberoModal.tsx",
+        "start": 240,
+        "startLoc": {
+          "column": 14,
+          "line": 240,
+          "position": 6817
+        }
+      },
+      "format": "tsx",
+      "fragment": "              />\n            </div>\n            <div className=\"col-6\">\n              <label className=\"etiqueta-campo\">Contraseña *</label>\n              <input\n                className=\"campo-formulario\"\n                type=\"password\"\n                name=\"password\"\n                value={form.password}\n                onChange={handleChange}",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 10,
+      "secondFile": {
+        "end": 169,
+        "endLoc": {
+          "column": 39,
+          "line": 169,
+          "position": 5267
+        },
+        "name": "components/modals/RegistroClienteModal.tsx",
+        "start": 160,
+        "startLoc": {
+          "column": 14,
+          "line": 160,
+          "position": 4932
+        }
+      },
+      "tokens": 50
+    },
+    {
+      "firstFile": {
+        "end": 280,
+        "endLoc": {
+          "column": 65,
+          "line": 280,
+          "position": 8071
+        },
+        "name": "components/modals/RegistroBarberoModal.tsx",
+        "start": 262,
+        "startLoc": {
+          "column": 14,
+          "line": 262,
+          "position": 7573
+        }
+      },
+      "format": "tsx",
+      "fragment": "              />\n            </div>\n          </div>\n\n          {error && (\n            <div className=\"su-alerta-error mt-3\">\n              <i className=\"bi bi-exclamation-circle me-2\" />\n              {error}\n            </div>\n          )}\n\n          <button\n            className=\"btn-principal w-100 su-btn-submit mt-3\"\n            onClick={handleSubmit}\n            disabled={cargando}\n          >\n            {cargando ? (\n              <>\n                <i className=\"bi bi-arrow-repeat su-spin me-2\" />",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 19,
+      "secondFile": {
+        "end": 200,
+        "endLoc": {
+          "column": 65,
+          "line": 200,
+          "position": 6256
+        },
+        "name": "components/modals/RegistroClienteModal.tsx",
+        "start": 182,
+        "startLoc": {
+          "column": 14,
+          "line": 182,
+          "position": 5758
+        }
+      },
+      "tokens": 74
+    },
+    {
+      "firstFile": {
+        "end": 307,
+        "endLoc": {
+          "column": 1,
+          "line": 307,
+          "position": 8665
+        },
+        "name": "components/modals/RegistroBarberoModal.tsx",
+        "start": 287,
+        "startLoc": {
+          "column": 14,
+          "line": 287,
+          "position": 8267
+        }
+      },
+      "format": "tsx",
+      "fragment": "              </>\n            )}\n          </button>\n\n          <p className=\"su-modal-pie\">\n            ¿Ya tienes cuenta?{\" \"}\n            <span\n              className=\"su-link\"\n              onClick={() => {\n                onClose();\n                onAbrirLogin();\n              }}\n            >\n              Inicia sesión\n            </span>\n          </p>\n        </div>\n      </div>\n    </div>\n  );\n}",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 21,
+      "secondFile": {
+        "end": 227,
+        "endLoc": {
+          "column": 1,
+          "line": 227,
+          "position": 6843
+        },
+        "name": "components/modals/RegistroClienteModal.tsx",
+        "start": 207,
+        "startLoc": {
+          "column": 14,
+          "line": 207,
+          "position": 6445
+        }
+      },
+      "tokens": 73
+    },
+    {
+      "firstFile": {
+        "end": 40,
+        "endLoc": {
+          "column": 7,
+          "line": 40,
+          "position": 1333
+        },
+        "name": "components/modals/RegistroClienteModal.tsx",
+        "start": 19,
+        "startLoc": {
+          "column": 38,
+          "line": 19,
+          "position": 772
+        }
+      },
+      "format": "tsx",
+      "fragment": "  const { registrarCliente } = useApp();\n\n  const [form, setForm] = useState({\n    nombre: \"\",\n    apellido: \"\",\n    correo: \"\",\n    telefono: \"\",\n    cedula: \"\", // ✅ \"cedula\" — coincide con FormularioRegistroCliente\n    password: \"\",\n  });\n\n  const [confirmar, setConfirmar] = useState(\"\"); // ✅ fuera del form y del handler\n\n  const [error, setError] = useState(\"\");\n  const [cargando, setCargando] = useState(false);\n\n  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {\n    setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));\n    setError(\"\");\n  };\n\n  const handleConfirmarChange = (e: React.ChangeEvent<HTMLInputElement>) => {",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 22,
+      "secondFile": {
+        "end": 33,
+        "endLoc": {
+          "column": 7,
+          "line": 33,
+          "position": 944
+        },
+        "name": "pages/Register.tsx",
+        "start": 15,
+        "startLoc": {
+          "column": 23,
+          "line": 15,
+          "position": 463
+        }
+      },
+      "tokens": 126
+    },
+    {
+      "firstFile": {
+        "end": 54,
+        "endLoc": {
+          "column": 15,
+          "line": 54,
+          "position": 1771
+        },
+        "name": "components/modals/RegistroClienteModal.tsx",
+        "start": 46,
+        "startLoc": {
+          "column": 4,
+          "line": 46,
+          "position": 1503
+        }
+      },
+      "format": "tsx",
+      "fragment": "    const { nombre, apellido, correo, telefono, cedula, password } = form;\n\n    if (!nombre || !apellido || !correo || !cedula || !password) {\n      setError(\"Completa todos los campos obligatorios.\");\n      return;\n    }\n\n    if (password !== confirmar) {\n      setError(\"Las contraseñas no coinciden.\");",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 9,
+      "secondFile": {
+        "end": 43,
+        "endLoc": {
+          "column": 15,
+          "line": 43,
+          "position": 1298
+        },
+        "name": "pages/Register.tsx",
+        "start": 35,
+        "startLoc": {
+          "column": 4,
+          "line": 35,
+          "position": 1022
+        }
+      },
+      "tokens": 52
+    },
+    {
+      "firstFile": {
+        "end": 79,
+        "endLoc": {
+          "column": 5,
+          "line": 79,
+          "position": 2240
+        },
+        "name": "components/modals/RegistroClienteModal.tsx",
+        "start": 59,
+        "startLoc": {
+          "column": 65,
+          "line": 59,
+          "position": 1923
+        }
+      },
+      "format": "tsx",
+      "fragment": "      setError(\"La contraseña debe tener al menos 6 caracteres.\");\n      return;\n    }\n\n    setCargando(true);\n    const { ok, mensaje } = await registrarCliente({\n      nombre,\n      apellido,\n      correo,\n      telefono,\n      cedula,\n      password,\n      fecha_registro: new Date(),\n    });\n\n    setCargando(false);\n\n    if (!ok) {\n      setError(mensaje);\n      return;\n    }",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 21,
+      "secondFile": {
+        "end": 67,
+        "endLoc": {
+          "column": 5,
+          "line": 67,
+          "position": 1788
+        },
+        "name": "pages/Register.tsx",
+        "start": 48,
+        "startLoc": {
+          "column": 64,
+          "line": 48,
+          "position": 1453
+        }
+      },
+      "tokens": 62
+    },
+    {
+      "firstFile": {
+        "end": 63,
+        "endLoc": {
+          "column": 21,
+          "line": 63,
+          "position": 2098
+        },
+        "name": "components/panels/Citas.tsx",
+        "start": 55,
+        "startLoc": {
+          "column": 14,
+          "line": 55,
+          "position": 1842
+        }
+      },
+      "format": "tsx",
+      "fragment": "              </td>\n            </tr>\n          ) : (\n            citas.map((cita) => (\n              <tr key={cita.id_cita}>\n                <td>\n                  {getNombreEspecialidad(cita.id_especialidad, especialidades)}\n                </td>\n                <td>{getNombreBarbero(cita.cedula_barbero, barberos)}</td>",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 9,
+      "secondFile": {
+        "end": 679,
+        "endLoc": {
+          "column": 21,
+          "line": 679,
+          "position": 19411
+        },
+        "name": "pages/DashboardBarbero.tsx",
+        "start": 671,
+        "startLoc": {
+          "column": 14,
+          "line": 671,
+          "position": 19155
+        }
+      },
+      "tokens": 56
+    },
+    {
+      "firstFile": {
+        "end": 70,
+        "endLoc": {
+          "column": 19,
+          "line": 70,
+          "position": 2375
+        },
+        "name": "components/panels/Citas.tsx",
+        "start": 63,
+        "startLoc": {
+          "column": 69,
+          "line": 63,
+          "position": 2146
+        }
+      },
+      "format": "tsx",
+      "fragment": "                <td>{getNombreBarbero(cita.cedula_barbero, barberos)}</td>\n                <td>{formatearFecha(cita.fecha)}</td>\n                <td>{cita.hora}</td>\n                <td>\n                  <Badge estado={cita.estado} />\n                </td>\n                <td>\n                  <button",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 8,
+      "secondFile": {
+        "end": 327,
+        "endLoc": {
+          "column": 19,
+          "line": 327,
+          "position": 9382
+        },
+        "name": "pages/DashboardBarbero.tsx",
+        "start": 320,
+        "startLoc": {
+          "column": 16,
+          "line": 320,
+          "position": 9153
+        }
+      },
+      "tokens": 60
+    },
+    {
+      "firstFile": {
+        "end": 79,
+        "endLoc": {
+          "column": 21,
+          "line": 79,
+          "position": 3229
+        },
+        "name": "components/panels/Perfil.tsx",
+        "start": 72,
+        "startLoc": {
+          "column": 48,
+          "line": 72,
+          "position": 2911
+        }
+      },
+      "format": "tsx",
+      "fragment": "          <EtiquetaSeccion>Información personal</EtiquetaSeccion>\n          <div className=\"row g-3\">\n            <div className=\"col-md-6\">\n              <Label>Nombre completo</Label>\n              <Input name=\"nombre_completo\" value={form.nombre_completo} onChange={handleChange} />\n            </div>\n            <div className=\"col-md-6\">\n              <Label>Teléfono</Label>",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 8,
+      "secondFile": {
+        "end": 546,
+        "endLoc": {
+          "column": 21,
+          "line": 546,
+          "position": 15842
+        },
+        "name": "pages/DashboardBarbero.tsx",
+        "start": 535,
+        "startLoc": {
+          "column": 45,
+          "line": 535,
+          "position": 15462
+        }
+      },
+      "tokens": 63
+    },
+    {
+      "firstFile": {
+        "end": 45,
+        "endLoc": {
+          "column": 15,
+          "line": 45,
+          "position": 1760
+        },
+        "name": "components/panels/admin/PanelBarberos.tsx",
+        "start": 35,
+        "startLoc": {
+          "column": 62,
+          "line": 35,
+          "position": 1589
+        }
+      },
+      "format": "tsx",
+      "fragment": "      setBarberos(await reportesService.obtenerReporteBarberos());\n    } catch (err) {\n      setError(getMensajeError(err));\n    } finally {\n      setCargando(false);\n    }\n  }, []);\n\n  useEffect(() => {\n    cargar();\n  }, [cargar]);",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 11,
+      "secondFile": {
+        "end": 63,
+        "endLoc": {
+          "column": 15,
+          "line": 63,
+          "position": 2004
+        },
+        "name": "components/panels/admin/PanelMetricas.tsx",
+        "start": 53,
+        "startLoc": {
+          "column": 55,
+          "line": 53,
+          "position": 1833
+        }
+      },
+      "tokens": 50
+    },
+    {
+      "firstFile": {
+        "end": 60,
+        "endLoc": {
+          "column": 6,
+          "line": 60,
+          "position": 2160
+        },
+        "name": "components/panels/admin/PanelClientesFieles.tsx",
+        "start": 46,
+        "startLoc": {
+          "column": 8,
+          "line": 46,
+          "position": 1764
+        }
+      },
+      "format": "tsx",
+      "fragment": "        </EtiquetaSeccion>\n        <Button variante=\"nav\" onClick={cargar} disabled={cargando}>\n          <i className=\"bi bi-arrow-clockwise me-1\" />\n          Actualizar\n        </Button>\n      </div>\n\n      {error && (\n        <div className=\"su-alerta-error\" style={{ marginBottom: \"1rem\" }}>\n          <i className=\"bi bi-exclamation-circle me-2\" />\n          {error}\n        </div>\n      )}\n\n      <div style={{ overflowX: \"auto\" }}>",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 15,
+      "secondFile": {
+        "end": 90,
+        "endLoc": {
+          "column": 6,
+          "line": 90,
+          "position": 2773
+        },
+        "name": "components/panels/admin/PanelMetricas.tsx",
+        "start": 76,
+        "startLoc": {
+          "column": 40,
+          "line": 76,
+          "position": 2377
+        }
+      },
+      "tokens": 79
+    },
+    {
+      "firstFile": {
+        "end": 137,
+        "endLoc": {
+          "column": 33,
+          "line": 137,
+          "position": 4769
+        },
+        "name": "components/panels/admin/PanelMetricas.tsx",
+        "start": 124,
+        "startLoc": {
+          "column": 26,
+          "line": 124,
+          "position": 4353
+        }
+      },
+      "format": "tsx",
+      "fragment": "                          </td>\n                          <td>{fila.total}</td>\n                        </tr>\n                      ))\n                    )}\n                  </tbody>\n                </table>\n              </div>\n            </div>\n\n            {/* Citas por especialidad */}\n            <div className=\"col-lg-4\">\n              <div className=\"tarjeta-servicio\" style={{ height: \"auto\" }}>\n                <EtiquetaSeccion>Citas por servicio</EtiquetaSeccion>",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 14,
+      "secondFile": {
+        "end": 168,
+        "endLoc": {
+          "column": 33,
+          "line": 168,
+          "position": 5955
+        },
+        "name": "components/panels/admin/PanelMetricas.tsx",
+        "start": 155,
+        "startLoc": {
+          "column": 49,
+          "line": 155,
+          "position": 5544
+        }
+      },
+      "tokens": 76
+    },
+    {
+      "firstFile": {
+        "end": 15,
+        "endLoc": {
+          "column": 12,
+          "line": 15,
+          "position": 540
+        },
+        "name": "data/catalogo.ts",
+        "start": 4,
+        "startLoc": {
+          "column": 54,
+          "line": 4,
+          "position": 152
+        }
+      },
+      "format": "typescript",
+      "fragment": "  { id_especialidad: 1, especialidad: \"Corte Clásico\", tiempo_estimado: 30 },\n  { id_especialidad: 2, especialidad: \"Arreglo de Barba\", tiempo_estimado: 20 },\n  { id_especialidad: 3, especialidad: \"Corte + Barba\", tiempo_estimado: 50 },\n  { id_especialidad: 4, especialidad: \"Afeitado Navaja\", tiempo_estimado: 40 },\n  {\n    id_especialidad: 5,\n    especialidad: \"Degradado Premium\",\n    tiempo_estimado: 45,\n  },\n];\n\nexport const horasDisponibles = [",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 12,
+      "secondFile": {
+        "end": 25,
+        "endLoc": {
+          "column": 12,
+          "line": 25,
+          "position": 989
+        },
+        "name": "data/mockData.ts",
+        "start": 14,
+        "startLoc": {
+          "column": 53,
+          "line": 14,
+          "position": 612
+        }
+      },
+      "tokens": 67
+    },
+    {
+      "firstFile": {
+        "end": 37,
+        "endLoc": {
+          "column": 2,
+          "line": 37,
+          "position": 817
+        },
+        "name": "data/catalogo.ts",
+        "start": 11,
+        "startLoc": {
+          "column": 23,
+          "line": 11,
+          "position": 513
+        }
+      },
+      "format": "typescript",
+      "fragment": "    tiempo_estimado: 45,\n  },\n];\n\nexport const horasDisponibles = [\n  \"08:00\",\n  \"08:30\",\n  \"09:00\",\n  \"09:30\",\n  \"10:00\",\n  \"10:30\",\n  \"11:00\",\n  \"11:30\",\n  \"12:00\",\n  \"12:30\",\n  \"13:00\",\n  \"13:30\",\n  \"14:00\",\n  \"14:30\",\n  \"15:00\",\n  \"15:30\",\n  \"16:00\",\n  \"16:30\",\n  \"17:00\",\n  \"17:30\",\n  \"18:00\",\n];",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 27,
+      "secondFile": {
+        "end": 192,
+        "endLoc": {
+          "column": 2,
+          "line": 192,
+          "position": 4839
+        },
+        "name": "data/mockData.ts",
+        "start": 166,
+        "startLoc": {
+          "column": 24,
+          "line": 166,
+          "position": 4561
+        }
+      },
+      "tokens": 54
+    },
+    {
+      "firstFile": {
+        "end": 69,
+        "endLoc": {
+          "column": 7,
+          "line": 69,
+          "position": 2382
+        },
+        "name": "hooks/useCitas.ts",
+        "start": 58,
+        "startLoc": {
+          "column": 67,
+          "line": 58,
+          "position": 2153
+        }
+      },
+      "format": "typescript",
+      "fragment": "        const actualizada = await citasService.cancelarCita(id_cita);\n        setCitas((prev) =>\n          prev.map((c) => (c.id_cita === id_cita ? actualizada : c)),\n        );\n      } catch (err) {\n        notificarError(getMensajeError(err));\n      }\n    },\n    [notificarError],\n  );\n\n  const actualizarEstadoCita = useCallback(",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 12,
+      "secondFile": {
+        "end": 87,
+        "endLoc": {
+          "column": 7,
+          "line": 87,
+          "position": 2887
+        },
+        "name": "hooks/useCitas.ts",
+        "start": 75,
+        "startLoc": {
+          "column": 8,
+          "line": 75,
+          "position": 2614
+        }
+      },
+      "tokens": 55
+    },
+    {
+      "firstFile": {
+        "end": 36,
+        "endLoc": {
+          "column": 41,
+          "line": 36,
+          "position": 1156
+        },
+        "name": "pages/AdminLogin.tsx",
+        "start": 26,
+        "startLoc": {
+          "column": 21,
+          "line": 26,
+          "position": 880
+        }
+      },
+      "format": "tsx",
+      "fragment": "    navigate(\"/admin\");\n  };\n\n  return (\n    <main className=\"home-page\">\n      <section className=\"hero\">\n        <div className=\"hero-lineas\" />\n        <div className=\"hero-letra\">S</div>\n\n        <div className=\"container position-relative\">\n          <div className=\"hero-etiqueta\">Acceso privado</div>",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 11,
+      "secondFile": {
+        "end": 56,
+        "endLoc": {
+          "column": 41,
+          "line": 56,
+          "position": 1764
+        },
+        "name": "pages/Login.tsx",
+        "start": 46,
+        "startLoc": {
+          "column": 25,
+          "line": 46,
+          "position": 1488
+        }
+      },
+      "tokens": 53
+    },
+    {
+      "firstFile": {
+        "end": 48,
+        "endLoc": {
+          "column": 46,
+          "line": 48,
+          "position": 1527
+        },
+        "name": "pages/AdminLogin.tsx",
+        "start": 36,
+        "startLoc": {
+          "column": 55,
+          "line": 36,
+          "position": 1170
+        }
+      },
+      "format": "tsx",
+      "fragment": "          <div className=\"hero-etiqueta\">Acceso privado</div>\n\n          <h1 className=\"hero-titulo\">\n            Style<span className=\"acento\">Up</span>\n          </h1>\n\n          <form\n            className=\"su-modal\"\n            style={{ marginTop: \"2rem\" }}\n            onSubmit={handleSubmit}\n          >\n            <div className=\"su-modal-body\">\n              <h4 className=\"su-modal-titulo\">Login superadmin</h4>",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 13,
+      "secondFile": {
+        "end": 68,
+        "endLoc": {
+          "column": 46,
+          "line": 68,
+          "position": 2135
+        },
+        "name": "pages/Login.tsx",
+        "start": 56,
+        "startLoc": {
+          "column": 55,
+          "line": 56,
+          "position": 1778
+        }
+      },
+      "tokens": 63
+    },
+    {
+      "firstFile": {
+        "end": 98,
+        "endLoc": {
+          "column": 33,
+          "line": 98,
+          "position": 3279
+        },
+        "name": "pages/AdminLogin.tsx",
+        "start": 59,
+        "startLoc": {
+          "column": 29,
+          "line": 59,
+          "position": 2003
+        }
+      },
+      "format": "tsx",
+      "fragment": "                    setCorreo(e.target.value);\n                    setError(\"\");\n                  }}\n                />\n              </div>\n\n              <div className=\"su-campo-grupo\">\n                <label className=\"etiqueta-campo\">Contrasena</label>\n                <input\n                  className=\"campo-formulario\"\n                  type=\"password\"\n                  placeholder=\"••••••••\"\n                  value={password}\n                  onChange={(e) => {\n                    setPassword(e.target.value);\n                    setError(\"\");\n                  }}\n                />\n              </div>\n\n              {error && (\n                <div className=\"su-alerta-error\">\n                  <i className=\"bi bi-exclamation-circle me-2\" />\n                  {error}\n                </div>\n              )}\n\n              <button\n                className=\"btn-principal w-100 su-btn-submit\"\n                type=\"submit\"\n                disabled={cargando}\n              >\n                {cargando ? (\n                  <>\n                    <i className=\"bi bi-arrow-repeat su-spin me-2\" />\n                    Verificando...\n                  </>\n                ) : (\n                  <>\n                    <i className=\"bi bi-shield-lock me-2\" />",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 40,
+      "secondFile": {
+        "end": 142,
+        "endLoc": {
+          "column": 33,
+          "line": 142,
+          "position": 4822
+        },
+        "name": "pages/Login.tsx",
+        "start": 103,
+        "startLoc": {
+          "column": 29,
+          "line": 103,
+          "position": 3546
+        }
+      },
+      "tokens": 163
+    },
+    {
+      "firstFile": {
+        "end": 67,
+        "endLoc": {
+          "column": 26,
+          "line": 67,
+          "position": 2647
+        },
+        "name": "pages/DashboardAdmin.tsx",
+        "start": 59,
+        "startLoc": {
+          "column": 6,
+          "line": 59,
+          "position": 2361
+        }
+      },
+      "format": "tsx",
+      "fragment": "      <aside className={`sidebar ${sidebarAbierto ? \"abierto\" : \"\"}`}>\n        <div className=\"sidebar-header\">\n          <a className=\"navbar-brand\" href=\"/\">\n            Style<span>Up</span>\n          </a>\n        </div>\n\n        <div className=\"sidebar-usuario\">\n          <Avatar inicial=\"A\" />",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 9,
+      "secondFile": {
+        "end": 84,
+        "endLoc": {
+          "column": 26,
+          "line": 84,
+          "position": 1891
+        },
+        "name": "pages/DashboardBarbero.tsx",
+        "start": 76,
+        "startLoc": {
+          "column": 6,
+          "line": 76,
+          "position": 1605
+        }
+      },
+      "tokens": 62
+    },
+    {
+      "firstFile": {
+        "end": 116,
+        "endLoc": {
+          "column": 6,
+          "line": 116,
+          "position": 4076
+        },
+        "name": "pages/DashboardAdmin.tsx",
+        "start": 100,
+        "startLoc": {
+          "column": 54,
+          "line": 100,
+          "position": 3619
+        }
+      },
+      "format": "tsx",
+      "fragment": "              className={`nav-item-dash ${panelActivo === item.panel ? \"activo\" : \"\"}`}\n              onClick={() => handleNav(item.panel)}\n            >\n              <i className={`bi ${item.icono}`} />\n              {item.label}\n            </div>\n          ))}\n        </nav>\n\n        <div className=\"sidebar-footer\">\n          <button className=\"btn-cerrar-sesion\" onClick={logout}>\n            <i className=\"bi bi-box-arrow-left\" /> Cerrar sesión\n          </button>\n        </div>\n      </aside>\n\n      {/* Contenido */}",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 17,
+      "secondFile": {
+        "end": 136,
+        "endLoc": {
+          "column": 6,
+          "line": 136,
+          "position": 3500
+        },
+        "name": "pages/DashboardBarbero.tsx",
+        "start": 120,
+        "startLoc": {
+          "column": 61,
+          "line": 120,
+          "position": 3043
+        }
+      },
+      "tokens": 100
+    },
+    {
+      "firstFile": {
+        "end": 134,
+        "endLoc": {
+          "column": 15,
+          "line": 134,
+          "position": 4688
+        },
+        "name": "pages/DashboardAdmin.tsx",
+        "start": 117,
+        "startLoc": {
+          "column": 6,
+          "line": 117,
+          "position": 4100
+        }
+      },
+      "format": "tsx",
+      "fragment": "      <main className=\"main-content\">\n        <div className=\"topbar\">\n          <div className=\"d-flex align-items-center gap-3\">\n            <button\n              className=\"btn-menu-movil\"\n              onClick={() => setSidebarAbierto(true)}\n            >\n              <i className=\"bi bi-list\" />\n            </button>\n            <div>\n              <div\n                style={{\n                  fontFamily: \"'Playfair Display', serif\",\n                  fontSize: \"1.5rem\",\n                  fontWeight: 700,\n                  color: \"var(--claro)\",\n                }}\n              >",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 18,
+      "secondFile": {
+        "end": 153,
+        "endLoc": {
+          "column": 15,
+          "line": 153,
+          "position": 4088
+        },
+        "name": "pages/DashboardBarbero.tsx",
+        "start": 136,
+        "startLoc": {
+          "column": 6,
+          "line": 136,
+          "position": 3500
+        }
+      },
+      "tokens": 81
+    },
+    {
+      "firstFile": {
+        "end": 145,
+        "endLoc": {
+          "column": 26,
+          "line": 145,
+          "position": 5106
+        },
+        "name": "pages/DashboardAdmin.tsx",
+        "start": 138,
+        "startLoc": {
+          "column": 16,
+          "line": 138,
+          "position": 4882
+        }
+      },
+      "format": "tsx",
+      "fragment": "                </span>\n              </div>\n              <div style={{ fontSize: \".78rem\", color: \"var(--gris)\" }}>\n                {fechaActualLegible()}\n              </div>\n            </div>\n          </div>\n          <Avatar inicial=\"A\" />",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 8,
+      "secondFile": {
+        "end": 165,
+        "endLoc": {
+          "column": 20,
+          "line": 165,
+          "position": 4476
+        },
+        "name": "pages/DashboardBarbero.tsx",
+        "start": 157,
+        "startLoc": {
+          "column": 16,
+          "line": 157,
+          "position": 4240
+        }
+      },
+      "tokens": 52
+    },
+    {
+      "firstFile": {
+        "end": 297,
+        "endLoc": {
+          "column": 27,
+          "line": 297,
+          "position": 8493
+        },
+        "name": "pages/DashboardBarbero.tsx",
+        "start": 291,
+        "startLoc": {
+          "column": 6,
+          "line": 291,
+          "position": 8320
+        }
+      },
+      "format": "tsx",
+      "fragment": "      <table className=\"tabla-citas\">\n        <thead>\n          <tr>\n            <th>Servicio</th>\n            <th>Fecha</th>\n            <th>Hora</th>\n            <th>Estado</th>",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 7,
+      "secondFile": {
+        "end": 656,
+        "endLoc": {
+          "column": 27,
+          "line": 656,
+          "position": 18794
+        },
+        "name": "pages/DashboardBarbero.tsx",
+        "start": 650,
+        "startLoc": {
+          "column": 6,
+          "line": 650,
+          "position": 18621
+        }
+      },
+      "tokens": 50
+    },
+    {
+      "firstFile": {
+        "end": 322,
+        "endLoc": {
+          "column": 21,
+          "line": 322,
+          "position": 9234
+        },
+        "name": "pages/DashboardBarbero.tsx",
+        "start": 316,
+        "startLoc": {
+          "column": 26,
+          "line": 316,
+          "position": 8981
+        }
+      },
+      "format": "tsx",
+      "fragment": "            citasFiltradas.map((cita) => (\n              <tr key={cita.id_cita}>\n                <td>\n                  {getNombreEspecialidad(cita.id_especialidad, especialidades)}\n                </td>\n                <td>{formatearFecha(cita.fecha)}</td>\n                <td>{cita.hora}</td>",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 7,
+      "secondFile": {
+        "end": 680,
+        "endLoc": {
+          "column": 21,
+          "line": 680,
+          "position": 19465
+        },
+        "name": "pages/DashboardBarbero.tsx",
+        "start": 674,
+        "startLoc": {
+          "column": 17,
+          "line": 674,
+          "position": 19212
+        }
+      },
+      "tokens": 59
+    },
+    {
+      "firstFile": {
+        "end": 56,
+        "endLoc": {
+          "column": 41,
+          "line": 56,
+          "position": 1764
+        },
+        "name": "pages/Login.tsx",
+        "start": 43,
+        "startLoc": {
+          "column": 63,
+          "line": 43,
+          "position": 1437
+        }
+      },
+      "format": "tsx",
+      "fragment": "      setError(resultado.mensaje ?? \"Credenciales incorrectas.\");\n      return;\n    }\n    navigate(\"/dashboard\");\n  };\n\n  return (\n    <main className=\"home-page\">\n      <section className=\"hero\">\n        <div className=\"hero-lineas\" />\n        <div className=\"hero-letra\">S</div>\n\n        <div className=\"container position-relative\">\n          <div className=\"hero-etiqueta\">Iniciar sesion</div>",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 14,
+      "secondFile": {
+        "end": 79,
+        "endLoc": {
+          "column": 41,
+          "line": 79,
+          "position": 2093
+        },
+        "name": "pages/Register.tsx",
+        "start": 65,
+        "startLoc": {
+          "column": 22,
+          "line": 65,
+          "position": 1764
+        }
+      },
+      "tokens": 61
+    },
+    {
+      "firstFile": {
+        "end": 41,
+        "endLoc": {
+          "column": 25,
+          "line": 41,
+          "position": 1035
+        },
+        "name": "styles/dashboard.css",
+        "start": 33,
+        "startLoc": {
+          "column": 15,
+          "line": 33,
+          "position": 853
+        }
+      },
+      "format": "css",
+      "fragment": ".nav-item-dash {\n    display: flex;\n    align-items: center;\n    gap: .7rem;\n    padding: .6rem 1.4rem;\n    font-size: .88rem;\n    color: var(--gris);\n    cursor: pointer;\n    transition: color .2s, background .2s;",
+      "isNew": false,
+      "kind": "exact",
+      "lines": 9,
+      "secondFile": {
+        "end": 102,
+        "endLoc": {
+          "column": 25,
+          "line": 102,
+          "position": 3038
+        },
+        "name": "styles/dashboard.css",
+        "start": 94,
+        "startLoc": {
+          "column": 19,
+          "line": 94,
+          "position": 2856
+        }
+      },
+      "tokens": 52
+    }
+  ],
+  "statistics": {
+    "detectionDate": "2026-10-28T17:44:17.343Z",
+    "formats": {
+      "css": {
+        "clones": 1,
+        "duplicatedLines": 9,
+        "duplicatedTokens": 52,
+        "lines": 823,
+        "newClones": 0,
+        "newDuplicatedLines": 0,
+        "percentage": 1.0935601458080195,
+        "percentageTokens": 0.8754208754208754,
+        "sources": 2,
+        "tokens": 5940
+      },
+      "tsx": {
+        "clones": 29,
+        "duplicatedLines": 400,
+        "duplicatedTokens": 2071,
+        "lines": 4487,
+        "newClones": 0,
+        "newDuplicatedLines": 0,
+        "percentage": 8.914642299977714,
+        "percentageTokens": 8.700949500042013,
+        "sources": 25,
+        "tokens": 23802
+      },
+      "typescript": {
+        "clones": 5,
+        "duplicatedLines": 73,
+        "duplicatedTokens": 296,
+        "lines": 3789,
+        "newClones": 0,
+        "newDuplicatedLines": 0,
+        "percentage": 1.9266297176035891,
+        "percentageTokens": 1.4630288651640966,
+        "sources": 54,
+        "tokens": 20232
+      }
+    },
+    "total": {
+      "clones": 35,
+      "duplicatedLines": 482,
+      "duplicatedTokens": 2419,
+      "lines": 9099,
+      "newClones": 0,
+      "newDuplicatedLines": 0,
+      "percentage": 5.297285415979778,
+      "percentageTokens": 4.8405170688758155,
+      "sources": 81,
+      "tokens": 49974
+    }
+  }
+}

@@ -1,0 +1,741 @@
+{
+  "config": {
+    "argv": [
+      "/home/luis/.nvm/versions/node/v24.21.0/bin/node",
+      "/home/luis/Desktop/Jefrey/Proyecto_Web/node_modules/.bin/playwright",
+      "test",
+      "--project=portabilidad-chromium",
+      "--project=portabilidad-firefox",
+      "--project=portabilidad-iphone13",
+      "--project=portabilidad-pixel7",
+      "--project=portabilidad-ipad"
+    ],
+    "configFile": "/home/luis/Desktop/Jefrey/Proyecto_Web/playwright.config.ts",
+    "rootDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "aceptacion-chromium",
+        "name": "aceptacion-chromium",
+        "testDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/aceptacion\\.spec\\.ts/"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "usabilidad-chromium",
+        "name": "usabilidad-chromium",
+        "testDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/usabilidad\\.spec\\.ts/"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "portabilidad-chromium",
+        "name": "portabilidad-chromium",
+        "testDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/portabilidad\\.spec\\.ts/"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "portabilidad-firefox",
+        "name": "portabilidad-firefox",
+        "testDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/portabilidad\\.spec\\.ts/"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "portabilidad-webkit",
+        "name": "portabilidad-webkit",
+        "testDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/portabilidad\\.spec\\.ts/"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "portabilidad-iphone13",
+        "name": "portabilidad-iphone13",
+        "testDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/portabilidad\\.spec\\.ts/"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "portabilidad-pixel7",
+        "name": "portabilidad-pixel7",
+        "testDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/portabilidad\\.spec\\.ts/"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "portabilidad-ipad",
+        "name": "portabilidad-ipad",
+        "testDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/portabilidad\\.spec\\.ts/"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "portabilidad-chromium",
+        "testDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "snapshotDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "trace": "off",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "portabilidad-chromium"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "portabilidad-firefox",
+        "testDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "snapshotDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "trace": "off",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:157.0) Gecko/20100101 Firefox/157.0",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "firefox"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "portabilidad-firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "portabilidad-iphone13",
+        "testDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "snapshotDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "trace": "off",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+          "viewport": {
+            "width": 390,
+            "height": 664
+          },
+          "screen": {
+            "width": 390,
+            "height": 844
+          },
+          "deviceScaleFactor": 3,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "portabilidad-iphone13"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "portabilidad-pixel7",
+        "testDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "snapshotDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "trace": "off",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Mobile Safari/537.36",
+          "viewport": {
+            "width": 412,
+            "height": 839
+          },
+          "screen": {
+            "width": 412,
+            "height": 915
+          },
+          "deviceScaleFactor": 2.625,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "portabilidad-pixel7"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "portabilidad-ipad",
+        "testDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "snapshotDir": "/home/luis/Desktop/Jefrey/Proyecto_Web/pruebas/e2e",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "trace": "off",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (iPad; CPU OS 12_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1",
+          "viewport": {
+            "width": 768,
+            "height": 1024
+          },
+          "deviceScaleFactor": 2,
+          "isMobile": true,
+          "hasTouch": true,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "portabilidad-ipad"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "pruebas/reportes/e2e-html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "pruebas/reportes/e2e-resultados.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "portabilidad.spec.ts",
+      "file": "portabilidad.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "2.5.4 Pruebas de Portabilidad — Navegadores y Resoluciones",
+          "file": "portabilidad.spec.ts",
+          "line": 13,
+          "column": 6,
+          "specs": [
+            {
+              "title": "POR-01: Renderizado de Home y navegación a Login/Register sin desbordamiento horizontal",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "portabilidad-chromium",
+                  "projectName": "portabilidad-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2438,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-27T16:34:49.059Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d5bcbcd1b5410300c11-13575ad9889605387dff",
+              "file": "portabilidad.spec.ts",
+              "line": 14,
+              "column": 3
+            },
+            {
+              "title": "POR-02: Adaptabilidad responsiva en Dashboard Admin (menú lateral / botón móvil)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "portabilidad-chromium",
+                  "projectName": "portabilidad-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1315,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-27T16:34:51.599Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d5bcbcd1b5410300c11-9e3a81c2890c0e720e7e",
+              "file": "portabilidad.spec.ts",
+              "line": 35,
+              "column": 3
+            },
+            {
+              "title": "POR-01: Renderizado de Home y navegación a Login/Register sin desbordamiento horizontal",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "portabilidad-firefox",
+                  "projectName": "portabilidad-firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3721,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-27T16:34:53.406Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d5bcbcd1b5410300c11-c850d7028acc956d5b75",
+              "file": "portabilidad.spec.ts",
+              "line": 14,
+              "column": 3
+            },
+            {
+              "title": "POR-02: Adaptabilidad responsiva en Dashboard Admin (menú lateral / botón móvil)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "portabilidad-firefox",
+                  "projectName": "portabilidad-firefox",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1522,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-27T16:34:58.276Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d5bcbcd1b5410300c11-927bd68806590bb64428",
+              "file": "portabilidad.spec.ts",
+              "line": 35,
+              "column": 3
+            },
+            {
+              "title": "POR-01: Renderizado de Home y navegación a Login/Register sin desbordamiento horizontal",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "portabilidad-iphone13",
+                  "projectName": "portabilidad-iphone13",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1723,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-27T16:35:00.497Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d5bcbcd1b5410300c11-5c78c6ec4012ea824773",
+              "file": "portabilidad.spec.ts",
+              "line": 14,
+              "column": 3
+            },
+            {
+              "title": "POR-02: Adaptabilidad responsiva en Dashboard Admin (menú lateral / botón móvil)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "portabilidad-iphone13",
+                  "projectName": "portabilidad-iphone13",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1452,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-27T16:35:02.302Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d5bcbcd1b5410300c11-1d724e54bf5390b45abd",
+              "file": "portabilidad.spec.ts",
+              "line": 35,
+              "column": 3
+            },
+            {
+              "title": "POR-01: Renderizado de Home y navegación a Login/Register sin desbordamiento horizontal",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "portabilidad-pixel7",
+                  "projectName": "portabilidad-pixel7",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1771,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-27T16:35:04.194Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d5bcbcd1b5410300c11-e3cdef6fd581a74c601f",
+              "file": "portabilidad.spec.ts",
+              "line": 14,
+              "column": 3
+            },
+            {
+              "title": "POR-02: Adaptabilidad responsiva en Dashboard Admin (menú lateral / botón móvil)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "portabilidad-pixel7",
+                  "projectName": "portabilidad-pixel7",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1814,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-27T16:35:06.048Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d5bcbcd1b5410300c11-a5fd9ce8660057fd0351",
+              "file": "portabilidad.spec.ts",
+              "line": 35,
+              "column": 3
+            },
+            {
+              "title": "POR-01: Renderizado de Home y navegación a Login/Register sin desbordamiento horizontal",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "portabilidad-ipad",
+                  "projectName": "portabilidad-ipad",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2684,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-27T16:35:08.357Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d5bcbcd1b5410300c11-bb72fb5a624162e2ab7a",
+              "file": "portabilidad.spec.ts",
+              "line": 14,
+              "column": 3
+            },
+            {
+              "title": "POR-02: Adaptabilidad responsiva en Dashboard Admin (menú lateral / botón móvil)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "portabilidad-ipad",
+                  "projectName": "portabilidad-ipad",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1547,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-27T16:35:11.145Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "5d5bcbcd1b5410300c11-22cf4caf8bb153671198",
+              "file": "portabilidad.spec.ts",
+              "line": 35,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-27T16:34:48.594Z",
+    "duration": 24176.628,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

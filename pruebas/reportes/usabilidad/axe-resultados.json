@@ -1,0 +1,71 @@
+[
+  {
+    "vista": "Home (Inicio)",
+    "ruta": "/",
+    "violaciones": 0,
+    "reglasVioladas": [],
+    "pasa": 16
+  },
+  {
+    "vista": "Login (Cliente/Barbero)",
+    "ruta": "/login",
+    "violaciones": 1,
+    "reglasVioladas": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "description": "Ensure the order of headings is semantically correct",
+        "nodes": 1
+      }
+    ],
+    "pasa": 23
+  },
+  {
+    "vista": "Registro de Cliente",
+    "ruta": "/register",
+    "violaciones": 1,
+    "reglasVioladas": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "description": "Ensure the order of headings is semantically correct",
+        "nodes": 1
+      }
+    ],
+    "pasa": 22
+  },
+  {
+    "vista": "Login Superadmin",
+    "ruta": "/admin",
+    "violaciones": 1,
+    "reglasVioladas": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "description": "Ensure the order of headings is semantically correct",
+        "nodes": 1
+      }
+    ],
+    "pasa": 21
+  },
+  {
+    "vista": "Dashboard Superadmin",
+    "ruta": "/admin (autenticado)",
+    "violaciones": 2,
+    "reglasVioladas": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": 1
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "description": "Ensure that the page, or at least one of its frames contains a level-one heading",
+        "nodes": 1
+      }
+    ],
+    "pasa": 16
+  }
+]

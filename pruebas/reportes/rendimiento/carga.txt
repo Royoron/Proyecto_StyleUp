@@ -1,0 +1,24 @@
+     ✓ login 200
+     ✓ catálogo 200
+     ✓ disponibles 200
+     ✓ mis citas 200
+     ✗ reserva 201/409
+      ↳  99% — ✓ 1818 / ✗ 8
+
+   ✓ checks.........................: 99.95% ✓ 18459      ✗ 8    
+     data_received..................: 32 MB  178 kB/s
+     data_sent......................: 5.2 MB 29 kB/s
+     http_req_blocked...............: avg=6.09µs  min=1.36µs   med=4.75µs  max=483.92µs p(90)=7.2µs   p(95)=8.22µs  
+     http_req_connecting............: avg=698ns   min=0s       med=0s      max=402.42µs p(90)=0s      p(95)=0s      
+   ✓ http_req_duration..............: avg=25.85ms min=587.53µs med=4.13ms  max=1.01s    p(90)=61.06ms p(95)=82.6ms  
+       { expected_response:true }...: avg=25.88ms min=587.53µs med=4.16ms  max=1.01s    p(90)=61.21ms p(95)=82.65ms 
+   ✓ http_req_failed................: 0.17%  ✓ 34         ✗ 19045
+     http_req_receiving.............: avg=70.28µs min=19.46µs  med=67.9µs  max=4.42ms   p(90)=94.16µs p(95)=104.88µs
+     http_req_sending...............: avg=17.03µs min=4.17µs   med=15.95µs max=1.56ms   p(90)=24.37µs p(95)=27.66µs 
+     http_req_tls_handshaking.......: avg=0s      min=0s       med=0s      max=0s       p(90)=0s      p(95)=0s      
+     http_req_waiting...............: avg=25.76ms min=534.67µs med=4.05ms  max=1.01s    p(90)=60.98ms p(95)=82.51ms 
+     http_reqs......................: 19079  107.107962/s
+     iteration_duration.............: avg=1.07s   min=1s       med=1.02s   max=1.97s    p(90)=1.16s   p(95)=1.56s   
+     iterations.....................: 5801   32.566344/s
+     vus............................: 1      min=0        max=55 
+     vus_max........................: 55     min=55       max=55 
